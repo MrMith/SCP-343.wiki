@@ -1,6 +1,6 @@
 ![](https://i.imgur.com/4lkS9vq.png)
 
-This a example of the default text (aka empty string) shown to 343 when they spawn with scp_hp set to -1.
+This a example of the default text (aka empty string) shown to 343 when they spawn with scp343_hp set to -1.
 
 If you set scp343_broadcastinfo to anything the player will be shown that in their console. If you want to show the time till you open the door you need to put 343DOORTIME in the normal text and if you want the following information on the next line you need to put \n.
 
